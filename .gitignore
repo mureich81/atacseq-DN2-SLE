@@ -1,0 +1,5 @@
+*.bigWig
+*.bam
+*.bai
+*.fastq.gz
+*.tar
